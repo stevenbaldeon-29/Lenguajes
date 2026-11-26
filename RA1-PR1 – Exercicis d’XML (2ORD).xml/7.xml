@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<llibreria
+xmlns:ficcio="http://exemple.com/ficcio"
+xmlns:noficcio="http://exemple.com/noficcio">
+
+    <ficcio:llibre>
+        <ficcio:titol>1984</ficcio:titol>
+        <ficcio:autor>George Orwell</ficcio:autor>
+        <ficcio:genere>Ficció</ficcio:genere>
+    </ficcio:llibre>
+
+    <noficcio:llibre>
+        <noficcio:titol>Sapiens</noficcio:titol>
+        <noficcio:autor>Yuval Noah Harari</noficcio:autor>
+        <noficcio:genere>No-ficció</noficcio:genere>
+    </noficcio:llibre>
+</llibreria>
+

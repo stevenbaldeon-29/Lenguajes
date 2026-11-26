@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<metereologia>
+    <ciutat>
+        <nom>Madrid</nom>
+        <temperatura unitat="C">30</temperatura>
+        <humitat unitat="%">40</humitat>
+        <vent unitat="km/h">10</vent>
+    </ciutat>
+
+    <ciutat>
+        <nom>París</nom>
+        <temperatura unitat="C">20</temperatura>
+        <humitat unitat="%">55</humitat>
+        <vent unitat="km/h">12</vent>
+    </ciutat>
+
+    <ciutat>
+        <nom>Londres</nom>
+        <temperatura unitat="C">18</temperatura>
+        <humitat unitat="%">65</humitat>
+        <vent unitat="km/h">20</vent>
+    </ciutat>
+</metereologia>

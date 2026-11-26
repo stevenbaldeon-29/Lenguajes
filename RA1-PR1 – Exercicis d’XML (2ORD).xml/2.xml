@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<menu>
+    <plat vegetarian="si">
+        <nom>Espaguetis amb verdures</nom>
+        <descripcio>Espaguetis amb verdures fresques i oli d'oliva</descripcio>
+        <preu moneda="EUR">9.50</preu>
+    </plat>
+
+    <plat vegetarian="no">
+        <nom>Pollastre a la planxa</nom>
+        <descripcio>Pollastre a la planxa amb patates fregides</descripcio>
+        <preu moneda="EUR">12.0.</preu>
+    </plat>
+</menu>
+
+
+
+    

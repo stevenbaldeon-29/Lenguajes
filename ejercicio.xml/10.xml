@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<condicions>L&apos;oferta és vàlida per a compres &gt; 50 &amp; &lt; 100 euros </condicions>
+
+<producte>
+    <nom>Ordinador &quot;El Ràpid&quot;</nom>
+    <descripcio>Un ordinador ràpid &amp; potent.</descripcio>
+    <garantia>La garantia de l&apos;equip és &lt; 2
+    anys.</garantia>
+</producte>

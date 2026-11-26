@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cataleg>
+    <llibre>
+        <titol>El principito</titol>
+        <autor>Antoine de Saint</autor>
+        <any>1943</any>
+        <preu>15 euros</preu>
+    </llibre>
+    <llibre>
+        <titol>Harry Potter</titol>
+        <autor>J.K. Rowling</autor>
+        <any>1997</any>
+        <preu>20 euros</preu>
+    </llibre>
+    <llibre>
+        <titol>Cien años de soledad</titol>
+        <autor>Gabriel García Márquez</autor>
+        <any>1967</any>
+        <preu>18 euros</preu>
+    </llibre>     
+</cataleg>

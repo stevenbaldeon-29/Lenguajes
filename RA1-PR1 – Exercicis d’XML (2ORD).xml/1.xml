@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<llibre novetat="si">
+    <titol>El petit princep</titol>
+    <autor>Antoine de Saint-Exupery</autor>
+    <preu moneda="EUR">12.50</preu>
+    <any_publicacio>1943</any_publicacio>
+    <editorial>Salamandra</editorial>
+</llibre>

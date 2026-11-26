@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cursos
+xmlns : uni="http://example.com/university">
+    <uni : curso>
+        <uni : nombre>Ingles</uni : nombre>
+        <uni : profesor>Juan Lopez</uni : profesor>
+        <uni : creditos>5</uni : creditos>
+    </uni : curso>
+    <uni : curso>
+        <uni : nombre>Programacion</uni : nombre>
+        <uni : profesor>Rodrigo Puente</uni : profesor>
+        <uni : creditos>8</uni : creditos>
+    </uni : curso>
+    <uni : curso>
+        <uni : nombre>Base de datos</uni : nombre>
+        <uni : profesor>Pedro Gomez</uni : profesor>
+        <uni : creditos>3</uni : creditos>
+    </uni : curso>
+</cursos>

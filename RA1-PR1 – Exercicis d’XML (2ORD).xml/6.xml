@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<contactes
+xmlns:per="http://exemple.com/personals"
+xmlns:pro="http://exemple.com/professionals">
+
+    <per:persona>
+        <per:nom>Mario Garcia</per:nom>
+        <per:telefon>612345678</per:telefon>
+    </per:persona>
+
+    <pro:empresa>
+        <pro:nom>SEAT</pro:nom>
+        <pro:telefon>987654321</pro:telefon>
+    </pro:empresa>
+</contactes>
+

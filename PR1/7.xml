@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<meteorologia>
+    <ciutat>Barcelona</ciutat>
+    <temperatura unitat="c">25</temperatura>
+    <humitat unitat="%">60</humitat>
+    <vent unitat="km/h">15</vent>
+</meteorologia>
+
+<!--He utilizat etiquetes per representar les dades principals i atributs per indicar les unitats de mesura-->

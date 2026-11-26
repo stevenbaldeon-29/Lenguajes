@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<practica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="1.xsd">
+ <nom>Marta Roca</nom>
+ <quantitat>-15</quantitat>
+ <preu>49.95</preu>
+ <any>1987</any>
+ <!-- XSD: Si l'element està buit, pren el valor "Pendent" -->
+ <estat></estat>
+ <!-- XSD: La puntuació màxima sempre ha de ser 100 -->
+ <puntuacioMaxima>100</puntuacioMaxima>
+ <!-- XSD: L'IVA ha de ser exactament 21.0 -->
+ <iva>21.0</iva>
+ </practica>

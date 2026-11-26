@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hoteles>
+    <hotel>
+        <nom>Hotel Barcelona</nom>
+        <telefon>987654321</telefon>
+        <adreca>Carrer Mallora 146</adreca>
+        <ciutat>Barcelona</ciutat>
+        <pais>Espanya</pais>
+        <estrelles>4</estrelles>
+        <descripio>Hotel modern situat al centre de Barcelona</descripcio>
+        <suites>6</suites>
+    </hotel>
+    <hotel>
+        <nom>Hotel Madrid</nom>
+        <telefon>956892461</telefon>
+        <adreca>Carrer Formentera 168</adreca>
+        <ciutat>Madrid</ciutat>
+        <pais>Espanya</pais>
+        <estrelles>5</estrelles>
+        <descripio>Hotel elegant situat al centre de Madrid</descripcio>
+        <suites>10</suites>
+    </hotel>
+    <hotel>
+        <nom>Hotel Valencia</nom>
+        <telefon>987654321</telefon>
+        <adreca>Carrer prosperitat 56</adreca>
+        <ciutat>Valencia</ciutat>
+        <pais>Espanya</pais>
+        <estrelles>4</estrelles>
+        <descripio>Hotel modern situat al centre de Valencia</descripcio>
+        <suites>5</suites>
+    </hotel>
+</hoteles>
+

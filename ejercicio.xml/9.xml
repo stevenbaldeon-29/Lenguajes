@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<biblioteca
+xmlns : ll="http://example.org/llibres"
+xmlns : rev="http://example.org/revistes">
+    <ll : llibre>
+        <ll: titol>La bella y la bestia</ll : titol>
+        <ll : autor>Luis Garcia</ll : autor>
+    </11 : llibre>
+    <rev : revistes>
+        <rev: titol>Hola</rev : titol>
+        <rev : editor>Jose Sanchez</rev : autor>
+    </rev : revistes>
+</biblioteca>
+
+

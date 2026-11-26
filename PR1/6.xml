@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cataleg>
+    <pelicula>
+        <nom>Interestelar</nom>
+        <director>Christoper Nolan</directos>
+        <any>2014</any>
+        <genere>Ciencia ficció</genere>
+        <durada>169 minuts</durada>
+        <valoracio>9</valoracio>
+    </pelicula>
+    <pelicula>
+        <nom>Gladiator</nom>
+        <director>Ridley Scott</directos>
+        <any>200</any>
+        <genere>Acció</genere>
+        <durada>155 minuts</durada>
+        <valoracio>8</valoracio>
+    </pelicula>
+</cataleg>  
